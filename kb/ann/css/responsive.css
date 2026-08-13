@@ -1,0 +1,224 @@
+@media (max-width:1024px) {
+
+    .hero {
+        gap: 40px;
+    }
+
+    .hero-right h1 {
+        font-size: 50px;
+    }
+
+    .profile-box {
+        width: 320px;
+        height: 320px;
+    }
+
+    .about-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+@media (max-width:768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+        font-size: 28px;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #08111f;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+        padding: 30px 0;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .cv-btn {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 140px;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+
+    .hero-right h1 {
+        font-size: 42px;
+    }
+
+    .hero-right h2 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .profile-box {
+        width: 260px;
+        height: 260px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 35px;
+    }
+
+}
+
+
+
+@media (max-width:480px) {
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .hero {
+        padding: 120px 20px;
+    }
+
+    .hero-right h1 {
+        font-size: 32px;
+    }
+
+    .hero-right h2 {
+        font-size: 22px;
+    }
+
+    .hero-right p {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .profile-box {
+        width: 220px;
+        height: 220px;
+    }
+
+    .btn,
+    .btn-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .social-icons {
+        flex-wrap: wrap;
+    }
+
+    .stat-card {
+        padding: 25px;
+    }
+
+    .about,
+    .skills,
+    .services,
+    .projects,
+    .contact {
+        padding: 70px 20px;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .project-card img {
+        height: 180px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 15px;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+}
+
+
+
+@media (max-width:768px) {
+
+    .menu-btn {
+        display: block;
+        order: 2;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        width: 220px;
+        background: #111c2f;
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+}

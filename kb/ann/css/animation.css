@@ -1,0 +1,273 @@
+.fade-up {
+   opacity: 0;
+   transform: translateY(60px);
+   transition: all .8s ease;
+}
+
+.fade-up.show {
+   opacity: 1;
+   transform: translateY(0);
+}
+
+
+
+.fade-left {
+   opacity: 0;
+   transform: translateX(-80px);
+   transition: all .8s ease;
+}
+
+.fade-left.show {
+   opacity: 1;
+   transform: translateX(0);
+}
+
+
+
+.fade-right {
+   opacity: 0;
+   transform: translateX(80px);
+   transition: all .8s ease;
+}
+
+.fade-right.show {
+   opacity: 1;
+   transform: translateX(0);
+}
+
+
+
+.zoom {
+   opacity: 0;
+   transform: scale(.8);
+   transition: .8s;
+}
+
+.zoom.show {
+   opacity: 1;
+   transform: scale(1);
+}
+
+
+
+.profile-box {
+   animation: floating 5s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+   0% {
+      transform: translateY(0);
+   }
+
+   50% {
+      transform: translateY(-20px);
+   }
+
+   100% {
+      transform: translateY(0);
+   }
+
+}
+
+
+
+.btn,
+.cv-btn {
+
+   transition: .4s;
+
+}
+
+.btn:hover,
+.cv-btn:hover {
+
+   transform: translateY(-6px);
+
+   box-shadow: 0 0 15px cyan,
+      0 0 30px cyan,
+      0 0 60px cyan;
+
+}
+
+
+
+.social-icons a {
+
+   transition: .4s;
+
+}
+
+.social-icons a:hover {
+
+   transform: translateY(-8px) rotate(360deg);
+
+}
+
+
+
+.service-card,
+.project-card,
+.stat-card,
+.info-card {
+
+   transition: .5s;
+
+}
+
+.service-card:hover,
+.project-card:hover,
+.stat-card:hover,
+.info-card:hover {
+
+   transform: translateY(-12px);
+
+}
+
+
+
+.profile-box::before {
+
+   content: "";
+
+   position: absolute;
+
+   inset: -8px;
+
+   border-radius: 50%;
+
+   background: linear-gradient(45deg,
+         cyan,
+         #00ff99,
+         #00aaff,
+         cyan);
+
+   z-index: -1;
+
+   animation: borderRotate 5s linear infinite;
+
+}
+
+@keyframes borderRotate {
+
+   100% {
+
+      transform: rotate(360deg);
+
+   }
+
+}
+
+
+.particle {
+
+   position: absolute;
+
+   width: 6px;
+
+   height: 6px;
+
+   background: cyan;
+
+   border-radius: 50%;
+
+   opacity: .5;
+
+   animation: particle 10s linear infinite;
+
+}
+
+@keyframes particle {
+
+   0% {
+
+      transform: translateY(0);
+
+      opacity: 1;
+
+   }
+
+   100% {
+
+      transform: translateY(-800px);
+
+      opacity: 0;
+
+   }
+
+}
+
+
+.hero-right h1 {
+
+   animation: glow 3s infinite;
+
+}
+
+@keyframes glow {
+
+   0%,
+   100% {
+
+      text-shadow: 0 0 10px cyan;
+
+   }
+
+   50% {
+
+      text-shadow: 0 0 25px cyan;
+
+   }
+
+}
+
+
+
+.project-card img {
+
+   transition: .6s;
+
+}
+
+.project-card:hover img {
+
+   transform: scale(1.08);
+
+}
+
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+   border: 2px solid cyan;
+
+   box-shadow: 0 0 20px cyan;
+
+}
+
+
+
+::-webkit-scrollbar-thumb {
+
+   background: linear-gradient(cyan, #00ff99);
+
+}
+
+
+
+.loader-circle {
+
+   animation: loader 1s linear infinite;
+
+}
+
+@keyframes loader {
+
+   100% {
+
+      transform: rotate(360deg);
+
+   }
+
+}
